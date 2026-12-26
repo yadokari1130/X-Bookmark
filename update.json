@@ -1,7 +1,7 @@
 {
-  "latestVersion": "0.0.9",
-  "releaseDate": "2026-10-31",
-  "releaseUrl": "https://github.com/yadokari1130/x-bookmark/releases/tag/0.0.9",
-  "releaseNotes": "セキュリティアップデート",
+  "latestVersion": "0.0.10",
+  "releaseDate": "2026-12-26",
+  "releaseUrl": "https://github.com/yadokari1130/X-Bookmark/releases/tag/0.0.10",
+  "releaseNotes": "Xの新UI（タイムライン・ツイート欄・リプ欄）への対応（旧UIとの両対応）",
   "minVersion": "0.0.1"
 }
